@@ -1,4 +1,4 @@
-# azure-admin-labs
+# Azure-admin-labs
 ## Lab 1: Microsoft Entra ID and RBAC
 ## Goal
 My goal was to better understand Entra ID and RBAC.
